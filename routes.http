@@ -1,0 +1,64 @@
+### 🧑‍💼 Criar autor
+POST http://localhost:3000/autores
+Content-Type: application/json
+
+{
+  "name": "Machado de Assis",
+  "birthDate": "1839-06-21",
+  "sex": "Masculino",
+  "writingGenre": "Fiction"
+}
+
+###
+
+GET http://localhost:3000/autores
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "name": "João da Silva",
+  "birthDate": "1995-09-15",
+  "sex": "Masculino",
+  "address": "Rua das Flores, 123"
+}
+
+###
+
+GET http://localhost:3000/usuarios
+
+###
+
+POST http://localhost:3000/livros
+Content-Type: application/json
+
+{
+  "title": "Dom Casmurro",
+  "synopsis": "Clássico da literatura brasileira.",
+  "year": 1899,
+  "author": "COLOQUE_AQUI_O_ID_DO_AUTOR"
+}
+
+###
+
+GET http://localhost:3000/livros
+
+###
+
+POST http://localhost:3000/emprestimos
+Content-Type: application/json
+
+{
+  "userId": "COLOQUE_AQUI_O_ID_DO_USUARIO",
+  "bookId": "COLOQUE_AQUI_O_ID_DO_LIVRO"
+}
+
+###
+
+PUT http://localhost:3000/emprestimos/devolver/COLOQUE_AQUI_O_ID_DO_EMPRESTIMO
+
+###
+
+GET http://localhost:3000/emprestimos
