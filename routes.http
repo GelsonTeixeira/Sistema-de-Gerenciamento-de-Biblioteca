@@ -11,11 +11,11 @@ Content-Type: application/json
 
 ###
 
-GET http://localhost:3000/autores
+GET http://localhost:3000/authors
 
 ###
 
-POST http://localhost:3000/usuarios
+POST http://localhost:3000/users
 Content-Type: application/json
 
 {
@@ -27,11 +27,11 @@ Content-Type: application/json
 
 ###
 
-GET http://localhost:3000/usuarios
+GET http://localhost:3000/users
 
 ###
 
-POST http://localhost:3000/livros
+POST http://localhost:3000/books
 Content-Type: application/json
 
 {
@@ -43,11 +43,11 @@ Content-Type: application/json
 
 ###
 
-GET http://localhost:3000/livros
+GET http://localhost:3000/books
 
 ###
 
-POST http://localhost:3000/emprestimos
+POST http://localhost:3000/loans
 Content-Type: application/json
 
 {
@@ -57,8 +57,8 @@ Content-Type: application/json
 
 ###
 
-PUT http://localhost:3000/emprestimos/devolver/COLOQUE_AQUI_O_ID_DO_EMPRESTIMO
+PUT http://localhost:3000/loans/devolver/COLOQUE_AQUI_O_ID_DO_EMPRESTIMO
 
 ###
 
-GET http://localhost:3000/emprestimos
+GET http://localhost:3000/loans

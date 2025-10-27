@@ -16,10 +16,10 @@ const PORT = process.env.PORT || 3000
 
 conexaoDB()
 
-app.use("/autores", authorRoutes)
-app.use("/usuarios", userRoutes)
-app.use("/livros", bookRoutes);
-app.use("/emprestimos", loanRoutes);
+app.use("/authors", authorRoutes)
+app.use("/users", userRoutes)
+app.use("/books", bookRoutes);
+app.use("/loans", loanRoutes);
 
 app.get("/", (req, res) => {
     res.send("API da biblioteca funcionado!")

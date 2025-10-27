@@ -12,21 +12,21 @@
 ## ⚙️ Funcionalidades
 
 ### 👩‍💼 Autores
-- `POST /autores` → Cadastrar um autor  
-- `GET /autores` → Listar todos os autores  
+- `POST /authors` → Cadastrar um autor  
+- `GET /authors` → Listar todos os autores  
 
 ### 👥 Usuários
-- `POST /usuarios` → Cadastrar um usuário  
-- `GET /usuarios` → Listar todos os usuários  
+- `POST /users` → Cadastrar um usuário  
+- `GET /users` → Listar todos os usuários  
 
 ### 📘 Livros
-- `POST /livros` → Cadastrar um livro (associado a um autor)  
-- `GET /livros` → Listar todos os livros  
+- `POST /books` → Cadastrar um livro (associado a um autor)  
+- `GET /books` → Listar todos os livros  
 
 ### 🔄 Empréstimos
-- `POST /emprestimos` → Criar um novo empréstimo  
-- `GET /emprestimos` → Listar todos os empréstimos  
-- `PUT /emprestimos/devolver/:loanId` → Devolver um livro  
+- `POST /loans` → Criar um novo empréstimo  
+- `GET /loans` → Listar todos os empréstimos  
+- `PUT /loans/devolver/:loanId` → Devolver um livro  
 
 ---
 
